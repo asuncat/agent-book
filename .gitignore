@@ -1,0 +1,45 @@
+# Node.js
+node_modules/
+npm-debug.log*
+yarn-error.log*
+
+# 忽略子 git 项目（各自有独立的 git 管理）
+# seip-admin/
+seip-app-handler/
+seip-app-outlets/
+seip-app-outlets-android/
+# seip-cloud/
+seip-stock-uni/
+# seip-uni/
+
+# 系统文件
+.DS_Store
+
+.agent/skills
+.claude
+.codex
+.codex-build/
+.qoder/
+.gemini
+
+.playwright-mcp
+.vscode/
+
+logs/
+openspec
+.version.example
+.nestedorder.json
+output/
+
+# MCP 配置（如果包含敏感信息）
+.claude/mcp-servers.json
+
+# RAG 数据库和模型缓存
+.rag-db/
+
+
+# 本地测试环境凭据
+/docs/tests/environments/*.local.md
+
+AGENTS.md
+知识文件编写规范.md
